@@ -1,11 +1,11 @@
 //
-//  CreateGoodsUseCase.swift
+//  GoodsUseCase.swift
 //  server
 //
 //  Created by Mario Rúa on 16/07/25.
 //
 
-public struct GoodsUseCases: GoodUseCasesProtocol {
+public struct GoodsUseCase: GoodUseCasesProtocol {
     let service: any GoodServiceProtocol
     
     public init(service: any GoodServiceProtocol) {
