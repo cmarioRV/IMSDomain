@@ -42,19 +42,3 @@ public struct CreateGoodsFromCsvResponse {
         self.goods = goods
     }
 }
-
-public struct GetGoodsRequest {
-    let req: Request
-    
-    public init(req: Request) {
-        self.req = req
-    }
-}
-
-public struct GetGoodsResponse {
-    public let goods: [Good]
-    
-    public init(goods: [Good]) {
-        self.goods = goods
-    }
-}
