@@ -12,4 +12,12 @@ public struct InvoiceGood: DomainModel {
     public var unit: String
     public var unitPrice: Double
     public var total: Double
+    
+    public init(name: String, quantity: Double, unit: String, unitPrice: Double, total: Double) {
+        self.name = name
+        self.quantity = quantity
+        self.unit = unit
+        self.unitPrice = unitPrice
+        self.total = total
+    }
 }

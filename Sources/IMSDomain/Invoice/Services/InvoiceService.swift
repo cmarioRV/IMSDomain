@@ -23,4 +23,9 @@ public struct InvoiceService: InvoiceServiceProtocol {
         let items = try await repository.getSimilarGoods(between: invoiceItems, and: storedItems, client: client)
         return items.products
     }
+    
+    public func getPairedItems(_ invoiceItems: [InvoiceGood], _ storedItems: [Good]) async throws -> [PairedGood] {
+            let items = try await repository.getSimilarGoods(between: invoiceItems, and: storedItems)
+            return items.products
+    }
 }

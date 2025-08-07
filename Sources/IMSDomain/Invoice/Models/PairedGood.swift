@@ -6,37 +6,38 @@
 //
 import IMSDomain
 
-public struct StoredGood: DomainModel {
-    public let name: String
-    
-    public init(name: String) {
-        self.name = name
-    }
-}
+//public struct StoredGood: DomainModel {
+//    public let name: String
+//    
+//    public init(name: String) {
+//        self.name = name
+//    }
+//}
 
 public struct PairedGoods: DomainModel {
-    let products: [PairedGood]
+    public let products: [PairedGood]
+    
+    public init(products: [PairedGood]) {
+        self.products = products
+    }
 }
 
 public struct PairedGood: DomainModel {
     public let invoiceName: String
-    public let possibleRelatedStoredGoods: [StoredGood]
+    public let candidateMatches: [GoodMatchResult]
     public let quantity: Double
     public let unitPrice: Double
     public let total: Double
-    public let providers: [Provider]
     
     public init(invoiceName: String,
-                possibleRelatedStoredGoods: [StoredGood],
+                candidateMatches: [GoodMatchResult],
                 quantity: Double,
                 unitPrice: Double,
-                total: Double,
-                providers: [Provider]) {
+                total: Double) {
         self.invoiceName = invoiceName
-        self.possibleRelatedStoredGoods = possibleRelatedStoredGoods
+        self.candidateMatches = candidateMatches
         self.quantity = quantity
         self.unitPrice = unitPrice
         self.total = total
-        self.providers = providers
     }
 }
