@@ -7,4 +7,5 @@
 
 public protocol UpdateInventoryUseCaseProtocol: Sendable {
     func stockingGoods(request: UpdateInventoryRequest) async throws -> UpdateInventoryResponse
+    func parsingItems(request: ParsingItemsRequest) async throws -> UpdateInventoryResponse
 }

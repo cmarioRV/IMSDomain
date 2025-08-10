@@ -17,5 +17,7 @@ public struct UpdateInventoryRequest {
 }
 
 public struct UpdateInventoryResponse {
+    public let purchaseDate: String?
+    public let providerName: String?
     public let products: [PairedGood]
 }
